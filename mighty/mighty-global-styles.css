@@ -1,0 +1,36 @@
+:root {
+  --mighty-theme-color: #f3ecd9;
+}
+
+/* Type Style: 8LvsodxJq2sKKBG3csz0n */
+.mighty-type-style-8LvsodxJq2sKKBG3csz0n {
+
+    font-family: "Lexia" !important;
+    --mighty-font-family: "Lexia" !important;
+
+
+
+
+
+
+
+
+}
+
+@media (min-width: 1280px) {
+.mighty-type-style-8LvsodxJq2sKKBG3csz0n {
+    font-size: 18px;
+}
+}
+
+@media (min-width: 600px) and (max-width: 1279px) {
+.mighty-type-style-8LvsodxJq2sKKBG3csz0n {
+    font-size: 17px;
+}
+}
+
+@media (max-width: 599px) {
+.mighty-type-style-8LvsodxJq2sKKBG3csz0n {
+    font-size: 17px;
+}
+}

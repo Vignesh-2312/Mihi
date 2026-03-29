@@ -1,0 +1,62 @@
+{
+  "version": "3.102.35072.0",
+  "course_id": "5xphHhph7J9",
+  "title": "mihi activity",
+  "thumbnail": "story_content/thumbnail.jpg",
+  "scenes": [
+    {
+      "title": "Untitled Scene"
+    }
+  ],
+  "slides": [
+    {
+      "id": "5mNgRwiuqw9",
+      "title": "Untitled Slide",
+      "scene_index": "1.1"
+    },
+    {
+      "id": "6olVALID56r",
+      "title": "Untitled Slide",
+      "scene_index": "1.2"
+    },
+    {
+      "id": "6dLWqtSOUL3",
+      "title": "Untitled Slide",
+      "scene_index": "1.3"
+    },
+    {
+      "id": "6mAe4yP4lg7",
+      "title": "Untitled Slide",
+      "scene_index": "1.4"
+    },
+    {
+      "id": "6S6uQqG7qzo",
+      "title": "Untitled Slide",
+      "scene_index": "1.5"
+    },
+    {
+      "id": "5WnsBEXwOMI",
+      "title": "Untitled Slide",
+      "scene_index": "1.6"
+    },
+    {
+      "id": "6eQj4OewZtR",
+      "title": "Untitled Slide",
+      "scene_index": "1.7"
+    },
+    {
+      "id": "62fCFgPGnp3",
+      "title": "Untitled Slide",
+      "scene_index": "1.8"
+    }
+  ],
+  "player": {
+    "name": "unified",
+    "width": 1760,
+    "height": 1078
+  },
+  "stage": {
+    "width": 1500,
+    "height": 960
+  }
+}
